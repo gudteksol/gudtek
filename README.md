@@ -1,2 +1,2 @@
-<img width="1000" height="1000" alt="johnny pfp - 2026-01-28T013044 886" src="https://github.com/user-attachments/assets/61ec3fb4-ed73-4c2b-8baf-c1158450d5b5" />
-CA: 
+<img width="400" height="400" alt="36a934c8-20b6-47ce-af6c-7f3d4092ab52" src="https://github.com/user-attachments/assets/4b4163ec-a9b1-448d-b3da-df95cbaae25d" />
+CA:
